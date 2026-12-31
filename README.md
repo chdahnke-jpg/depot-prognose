@@ -1,7 +1,10 @@
 # Depot-Prognose
 
-Mobiler Renditerechner auf Basis der ursprünglichen Excel-Tabelle.
+Zwei Browserversionen:
 
-## GitHub Pages aktivieren
+- `index.html`: optimierte Mobilversion
+- `desktop.html`: breite Desktop-/Browser-Version
+
+## GitHub Pages
 
 Unter **Settings > Pages** bei **Build and deployment** die Quelle **Deploy from a branch** auswählen. Anschließend **main** und **/(root)** wählen und speichern.
